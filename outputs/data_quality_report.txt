@@ -1,0 +1,26 @@
+
+====================================
+       DATA CLEANING REPORT
+====================================
+
+ORIGINAL DATASET
+----------------
+Total Rows: 541909
+Total Columns: 8
+Missing Values: 136534
+Duplicate Rows: 5268
+
+CLEANED DATASET
+---------------
+Total Rows: 536639
+Total Columns: 9
+Missing Values: 136489
+Duplicate Rows: 0
+
+CLEANING SUMMARY
+----------------
+Rows Removed: 5270
+
+====================================
+       END OF REPORT
+====================================
